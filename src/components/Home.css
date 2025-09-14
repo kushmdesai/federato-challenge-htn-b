@@ -1,0 +1,77 @@
+/* Home.css */
+body, html {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+}
+
+.landing-container {
+  text-align: center;
+  color: #111;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 50px;
+  background-color: #fff;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.nav-links a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #111;
+  font-weight: 500;
+}
+
+.hero {
+  padding: 100px 20px 60px;
+  background: linear-gradient(135deg, #6C63FF 0%, #00D4FF 100%);
+  color: white;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 1.25rem;
+  margin-bottom: 40px;
+}
+
+.cta-button {
+  background-color: #fff;
+  color: #6C63FF;
+  padding: 15px 30px;
+  font-weight: bold;
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+.features {
+  padding: 60px 20px;
+  background-color: #f9f9f9;
+}
+
+.feature-cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  margin-top: 40px;
+}
+
+.card {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  width: 250px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+footer {
+  padding: 20px;
+  background-color: #111;
+  color: #fff;
+}
